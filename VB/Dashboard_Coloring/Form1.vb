@@ -36,7 +36,7 @@ Namespace Dashboard_Coloring
 		Private Function CreateColorSchemeEntry(ByVal colorSchemeRecord As DataRow, ByVal dataSource As IDashboardDataSource, ByVal includeMeasures As Boolean) As ColorSchemeEntry
 			Dim categoryDefinition As New DimensionDefinition("CategoryName")
 			Dim countryDefinition As New DimensionDefinition("Country")
-			Dim priceDefinition As New MeasureDefinition("Extended Price")
+			Dim priceDefinition As New MeasureDefinition("ExtendedPrice")
 
 			Dim entry As New ColorSchemeEntry()
 			entry.DimensionKeys.Add(New ColorSchemeDimensionKey(categoryDefinition, colorSchemeRecord("CategoryName")))
@@ -58,8 +58,8 @@ Namespace Dashboard_Coloring
 			colorTable.Columns.Add("color", GetType(Color))
 			colorTable.Columns.Add("hatch", GetType(DXHatchStyle))
 			colorTable.Columns.Add("line", GetType(DXDashStyle))
-			colorTable.Rows.Add("Beverages", "UK", "Extended Price", Color.Red, DXHatchStyle.DiagonalCross, DXDashStyle.Dash)
-			colorTable.Rows.Add("Beverages", "USA", "Extended Price", Color.Green, DXHatchStyle.Sphere, DXDashStyle.Dot)
+			colorTable.Rows.Add("Beverages", "UK", "ExtendedPrice", Color.Red, DXHatchStyle.DiagonalCross, DXDashStyle.Dash)
+			colorTable.Rows.Add("Beverages", "USA", "ExtendedPrice", Color.Green, DXHatchStyle.Sphere, DXDashStyle.Dot)
 			Return colorTable
 		End Function
 	End Class
