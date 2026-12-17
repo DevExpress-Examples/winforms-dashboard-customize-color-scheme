@@ -36,7 +36,7 @@ namespace Dashboard_Coloring {
                                                         bool includeMeasures) {
             DimensionDefinition categoryDefinition = new DimensionDefinition("CategoryName");
             DimensionDefinition countryDefinition = new DimensionDefinition("Country");
-            MeasureDefinition priceDefinition = new MeasureDefinition("Extended Price");
+            MeasureDefinition priceDefinition = new MeasureDefinition("ExtendedPrice");
 
             ColorSchemeEntry entry = new ColorSchemeEntry();
             entry.DimensionKeys.Add(new ColorSchemeDimensionKey(categoryDefinition,
@@ -62,8 +62,8 @@ namespace Dashboard_Coloring {
             colorTable.Columns.Add("color", typeof(Color));
             colorTable.Columns.Add("hatch", typeof(DXHatchStyle));
             colorTable.Columns.Add("line", typeof(DXDashStyle));
-            colorTable.Rows.Add("Beverages", "UK", "Extended Price", Color.Red, DXHatchStyle.DiagonalCross, DXDashStyle.Dash);
-            colorTable.Rows.Add("Beverages", "USA", "Extended Price", Color.Green, DXHatchStyle.Sphere, DXDashStyle.Dot);
+            colorTable.Rows.Add("Beverages", "UK", "ExtendedPrice", Color.Red, DXHatchStyle.DiagonalCross, DXDashStyle.Dash);
+            colorTable.Rows.Add("Beverages", "USA", "ExtendedPrice", Color.Green, DXHatchStyle.Sphere, DXDashStyle.Dot);
             return colorTable;
         }
     }

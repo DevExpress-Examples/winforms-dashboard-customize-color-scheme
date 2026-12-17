@@ -2,9 +2,9 @@
 <Dashboard CurrencyCulture="en-US">
   <Title Text="Dashboard" />
   <DataConnections>
-    <DataConnection Name="nwindConnection" ProviderKey="Access97">
+    <DataConnection Name="nwindConnection" ProviderKey="SQLite">
       <Parameters>
-        <Parameter Name="database" Value="..\..\Data\nwind.mdb" />
+        <Parameter Name="database" Value="..\..\Data\nwind.db" />
         <Parameter Name="read only" Value="1" />
         <Parameter Name="generateConnectionHelper" Value="false" />
       </Parameters>
@@ -26,8 +26,8 @@
               <Column Name="UnitPrice" />
               <Column Name="Quantity" />
               <Column Name="Discount" />
-              <Column Name="Extended Price" />
-              <Column Name="Sales Person" />
+              <Column Name="ExtendedPrice" />
+              <Column Name="FullName" />
             </Columns>
           </Table>
         </Selection>
@@ -37,7 +37,7 @@
   <Items>
     <Chart ComponentName="chartDashboardItem1" Name="Chart 1" DataSource="dataSource1">
       <DataItems>
-        <Measure DataMember="Extended Price" UniqueName="DataItem0" />
+        <Measure DataMember="ExtendedPrice" UniqueName="DataItem0" />
         <Dimension DataMember="Country" UniqueName="DataItem1" />
         <Dimension DataMember="CategoryName" UniqueName="DataItem2" />
       </DataItems>
@@ -59,7 +59,7 @@
     </Chart>
     <Pie ComponentName="pieDashboardItem1" Name="Pies 1" DataSource="dataSource1">
       <DataItems>
-        <Measure DataMember="Extended Price" UniqueName="DataItem0" />
+        <Measure DataMember="ExtendedPrice" UniqueName="DataItem0" />
         <Dimension DataMember="Country" UniqueName="DataItem1" />
         <Dimension DataMember="CategoryName" TopNEnabled="true" TopNCount="3" TopNMeasure="DataItem0" UniqueName="DataItem2" />
         <Measure DataMember="Quantity" UniqueName="DataItem3" />
